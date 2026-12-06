@@ -39,7 +39,7 @@ Built with React + Supabase + Astro.
 ### **[WebDevLetter](https://alicalimli.substack.com/)**  
 My newsletter where I share practical web development tips and lessons from my experience with 1,000+ developers, helping them grow faster, avoid common mistakes, and build better careers.
 
-### **[Kotobi](https://alicalimli.com/kotobi)**  
+### **[Kotobi](http://kotobi.app/)**  
 A context-driven vocabulary learning app. Instead of generic word lists, describe your situation and get personalized vocabulary. React + TypeScript.
 
 ### **[Mundane Browser](https://alicalimli.com/mundane)**  
